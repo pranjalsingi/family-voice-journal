@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic
+pydantic-settings
+python-multipart
+openai
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
+alembic
+google-auth
+uuid6
